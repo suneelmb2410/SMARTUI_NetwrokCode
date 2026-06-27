@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "LilyGo-Modem-Series",
+			"path": "../LilyGo-Modem-Series"
+		}
+	],
+	"settings": {}
+}

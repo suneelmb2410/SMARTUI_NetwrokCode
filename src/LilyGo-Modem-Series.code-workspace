@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "LilyGo-Modem-Series",
+			"path": "../../LilyGo-Modem-Series"
+		},
+		{
+			"name": "MQTTS",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
